@@ -1,2 +1,2 @@
-﻿hello git
+﻿hello from feat/conflict
 second line
